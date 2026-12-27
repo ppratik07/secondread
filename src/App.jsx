@@ -48,8 +48,8 @@ function Hero() {
           </p>
           <div className="enter"><CaptureForm source="hero" /></div>
           <p className="small credibility enter">
-            A May 2026 scan of 380,000 AI-built apps found 5,000 leaking real customer data —
-            medical records and bank details included.
+            In May 2026, researchers scanned 380,000 public AI-built apps and assets and reported
+            about 5,000 exposing sensitive data — medical and financial information included.
           </p>
         </div>
         <div className="enter"><InspectionReport /></div>

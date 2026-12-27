@@ -1,5 +1,7 @@
-// Final copy from the validation brief, except the 10.5% line in `pains`, corrected to match
-// its source (arxiv.org/abs/2512.03262v1). Do not edit wording here without changing the brief.
+// Final copy from the validation brief, with three factual corrections:
+// - the 10.5% line in `pains` matches its source (arxiv.org/abs/2512.03262v1)
+// - the May 2026 scan is attributed as reported by researchers (RedAccess), here and in the hero
+// - the code-access answer promises no retention instead of "can't copy"; the scanner must honor it
 export const pains = [
   "Your app works. Customers pay. But in one 2025 benchmark, only 10.5% of AI builds were both working and secure — and you have no idea which side of that line you're on.",
   "A developer quoted you $2,500 for an audit. Is that fair? High? You can't tell, and they know it.",
@@ -96,8 +98,8 @@ export const tiers = [
 export const faqs = [
   ["I can't read code at all. Is this really for me?", 'It\'s only for you. Every finding is one plain sentence — "anyone can read your customer table" — plus the file it lives in and what a fix should cost. If you can read a home inspection report, you can read this.'],
   ['Why is this $299 when agencies charge $2,500 for the same thing?', "Agencies price in days of a senior engineer's time plus a sales call. We scan automatically and have a human review the findings — you pay for the review, not the overhead. Several agencies sell this exact report for $199 to $2,500 today; we think the owner version should cost less and update more often."],
-  ['Lovable already shows me a security check. Why do I need a second opinion?', "The platform's check verifies that safety features exist. It doesn't check whether your specific app, with your prompts and your data, actually leaks. In May 2026, 5,000 apps that shipped from these platforms were found leaking real data — a second opinion from outside the platform is the whole point."],
-  ['Is it safe to let you see my code?', "Access is read-only — we can't change, delete, or copy your repo, and you can revoke access in GitHub with one click. Your report is private until you choose to share the link."],
+  ['Lovable already shows me a security check. Why do I need a second opinion?', "The platform's check verifies that safety features exist. It doesn't check whether your specific app, with your prompts and your data, actually leaks. In May 2026, researchers reported about 5,000 apps built on platforms like these exposing sensitive data — a second opinion from outside the platform is the whole point."],
+  ['Is it safe to let you see my code?', "Access is read-only — we can't change or delete your repo, we don't keep your code after the scan, and you can revoke access in GitHub with one click. Your report is private until you choose to share the link."],
   ['What if the scan finds nothing wrong?', "Then you get something most founders don't have: proof. A high score with a shareable report is worth real money in an investor conversation or a sale."],
   ['Can I run a scan today?', "Not yet — we're opening access in small batches to keep report quality high. Sign up now and you're on the founding-user list: you'll get early access and your first scorecard free when your batch opens."],
 ]
